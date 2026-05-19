@@ -1,0 +1,12 @@
+{
+  "name": "discord-reaction-roles",
+  "version": "1.0.0",
+  "description": "Discord reaction role bot with panels, emoji-to-role mapping, and auto assign/remove",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1"
+  }
+}
